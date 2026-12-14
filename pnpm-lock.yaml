@@ -15,8 +15,8 @@ importers:
         specifier: 1.2.106
         version: 1.2.106
       '@iconify/react':
-        specifier: 6.0.4
-        version: 6.0.4(react@19.3.1)
+        specifier: 6.0.5
+        version: 6.0.5(react@19.3.1)
       '@next/third-parties':
         specifier: 16.5.1
         version: 16.5.1(next@16.5.1(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -151,8 +151,8 @@ packages:
   '@iconify-json/simple-icons@1.2.106':
     resolution: {integrity: sha512-vN9TaRtJC/tF+reZQplrgRjHn3M88End8R0+vX6Oe+eY9j+MkM+PZoLKOe/F3azT3F4mMeYZUCcMzIC66uSrSA==}
 
-  '@iconify/react@6.0.4':
-    resolution: {integrity: sha512-7nKd1eF52E1QGIl46eDWfMNPuTQHUxsXoK2Evgtu5jr386jCWTuWFLHM9vfsTNbUcKp+uq6ao+3skNUalDhH/w==}
+  '@iconify/react@6.0.5':
+    resolution: {integrity: sha512-0NVoAnrV5d+yx0uDZysI7cJp8/7WItJOz0TUZknKosgNNVsGF+WLChhWrosxyCKWa8LfWrq7eXJZSUT95LKKMA==}
     peerDependencies:
       react: '>=18.0.0'
 
@@ -1153,7 +1153,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify/react@6.0.4(react@19.3.1)':
+  '@iconify/react@6.0.5(react@19.3.1)':
     dependencies:
       '@iconify/types': 2.0.0
       react: 19.3.1
