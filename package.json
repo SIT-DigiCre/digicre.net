@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@iconify-json/material-symbols": "1.2.103",
-    "@iconify-json/simple-icons": "1.2.106",
+    "@iconify-json/simple-icons": "1.2.107",
     "@iconify/react": "6.0.5",
     "@next/third-parties": "16.5.3",
     "@splidejs/react-splide": "0.7.12",
